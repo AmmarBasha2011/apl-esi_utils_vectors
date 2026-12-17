@@ -1,0 +1,20 @@
+{
+  "name": "esi_utils_vectors",
+  "package": "esi-utils-vectors",
+  "version": "1.0.0",
+  "title": "مكتبة esi_utils_vectors للغة APL",
+  "description": "مكتبة esi_utils_vectors للغة APL. كلمات عربية للغة APL تلف حزمة esi_utils_vectors.",
+  "entry": "esi_utils_vectors_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esi-utils-vectors"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esi_utils_vectors"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esi_utils_vectors"
+}
