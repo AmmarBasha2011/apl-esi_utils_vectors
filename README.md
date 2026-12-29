@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة esi_utils_vectors للغة APL
 
 مكتبة esi_utils_vectors للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `esi_utils_vectors`.
